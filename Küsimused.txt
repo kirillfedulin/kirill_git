@@ -5,4 +5,5 @@ summad arvud
 3. Kuidas kloon repositroy git: 
 git clone 
 4. Mis tähendab "git branch Name" git: 
+lsia uus branch
 5. Mis tähendab git: 
