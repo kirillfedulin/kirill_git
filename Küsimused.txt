@@ -1,4 +1,4 @@
-1. Mis tähendab "NOW" fnkstioon Exel: 
+1. Mis tähendab "NOW" fnkstioon Exel: näitab praeguse kuupäeva ja kellaaja.
 2. Mis tänedab "SUM" funktsioon Exel: 
 3. Kuidas kloon repositroy git: 
 4. Mis tähendab "git branch Name" git: 
