@@ -1,0 +1,5 @@
+1. Mis tähendab "NOW" fnkstioon Exel: 
+2. Mis tänedab "SUM" funktsioon Exel: 
+3. Kuidas kloon repositroy git: 
+4. Mis tähendab "git branch Name" git: 
+5. Mis tähendab git: 
