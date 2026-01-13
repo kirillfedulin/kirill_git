@@ -6,4 +6,5 @@ summad arvud
 git clone 
 4. Mis tähendab "git branch Name" git: 
 lsia uus branch
-5. Mis tähendab git: 
+5. Mis tähendab git:
+võimaldab näha, kes, millal ja mida muutis
