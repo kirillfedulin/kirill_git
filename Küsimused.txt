@@ -2,4 +2,4 @@
 2. Mis tänedab "SUM" funktsioon Exel: Ta liidab arvud.
 3. Kuidas kloon repositroy git: git clone RepoNimi või diski nimi
 4. Mis tähendab "git branch Name" git: loob uue haru nimega Name.
-5. Mis tähendab git: 
+5. Mis tähendab git: versioonihaldussüsteem.
