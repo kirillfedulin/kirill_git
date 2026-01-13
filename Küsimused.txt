@@ -3,5 +3,6 @@ lisa aeg
 2. Mis tänedab "SUM" funktsioon Exel: 
 summad arvud
 3. Kuidas kloon repositroy git: 
+git clone 
 4. Mis tähendab "git branch Name" git: 
 5. Mis tähendab git: 
